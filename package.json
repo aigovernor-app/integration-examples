@@ -1,0 +1,30 @@
+{
+  "name": "aigovernor-integration-examples",
+  "version": "1.0.0",
+  "description": "Integration examples for AI Governor — enterprise governance control plane for AI agents. Drop-in OpenAI-compatible proxy with spend caps, approval gates, kill switch, and WORM audit log.",
+  "homepage": "https://aigovernor.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aigovernor/integration-examples.git"
+  },
+  "keywords": [
+    "ai-governance",
+    "llm-proxy",
+    "openai-compatible",
+    "ai-agent",
+    "audit-log",
+    "enterprise-ai",
+    "ai-compliance",
+    "langchain",
+    "crewai",
+    "autogen"
+  ],
+  "author": "AI Governor <hello@aigovernor.app> (https://aigovernor.app)",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
